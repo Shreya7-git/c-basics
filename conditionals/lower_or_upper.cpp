@@ -12,5 +12,8 @@ int main(){
         cout<<"Lowercase";
     }
     else cout<<"Not an alphabet";
+    // ternary statement
+    // condition ? stt1:stt2;
+    // n>=0?"pos":"neg"
     return 0;
 }
